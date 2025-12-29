@@ -1,0 +1,7 @@
+{
+  "name": "LiveCircle",
+  "description": "Real-time location sharing and safety app for friends and family.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
